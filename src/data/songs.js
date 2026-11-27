@@ -111,4 +111,52 @@ const songs = [
   }
 ];
 
-export default songs;
+const additionalSongs = [
+  { title: "Blinding Lights", artist: "The Weeknd", album: "After Hours", genre: "Synthwave", duration: "3:20", year: 2019 },
+  { title: "Levitating", artist: "Dua Lipa", album: "Future Nostalgia", genre: "Pop", duration: "3:23", year: 2020 },
+  { title: "As It Was", artist: "Harry Styles", album: "Harry's House", genre: "Pop", duration: "2:47", year: 2022 },
+  { title: "bad guy", artist: "Billie Eilish", album: "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?", genre: "Pop", duration: "3:14", year: 2019 },
+  { title: "Dreams", artist: "Fleetwood Mac", album: "Rumours", genre: "Alternative", duration: "4:17", year: 1977 },
+  { title: "Sweater Weather", artist: "The Neighbourhood", album: "I Love You.", genre: "Indie", duration: "4:00", year: 2013 },
+  { title: "Electric Feel", artist: "MGMT", album: "Oracular Spectacular", genre: "Indie", duration: "3:49", year: 2007 },
+  { title: "Riptide", artist: "Vance Joy", album: "Dream Your Life Away", genre: "Indie", duration: "3:24", year: 2013 },
+  { title: "Stolen Dance", artist: "Milky Chance", album: "Sadnecessary", genre: "Indie", duration: "5:14", year: 2013 },
+  { title: "Midnight Pretenders", artist: "Tomoko Aran", album: "Fuyū Kūkan", genre: "Synthwave", duration: "4:42", year: 1983 },
+  { title: "Intro", artist: "The xx", album: "xx", genre: "Indie", duration: "2:07", year: 2009 },
+  { title: "Retrograde", artist: "James Blake", album: "Overgrown", genre: "Electronic", duration: "3:43", year: 2013 },
+  { title: "Innerbloom", artist: "RÜFÜS DU SOL", album: "Bloom", genre: "Electronic", duration: "9:38", year: 2015 },
+  { title: "Opus", artist: "Eric Prydz", album: "Opus", genre: "Electronic", duration: "9:03", year: 2016 },
+  { title: "A Walk", artist: "Tycho", album: "Dive", genre: "Ambient", duration: "5:16", year: 2011 },
+  { title: "Awake", artist: "Tycho", album: "Awake", genre: "Ambient", duration: "4:44", year: 2014 },
+  { title: "Near Light", artist: "Ólafur Arnalds", album: "Living Room Songs", genre: "Ambient", duration: "3:28", year: 2011 },
+  { title: "Your Hand in Mine", artist: "Explosions in the Sky", album: "The Earth Is Not a Cold Dead Place", genre: "Alternative", duration: "8:17", year: 2003 },
+  { title: "Kettering", artist: "The Antlers", album: "Hospice", genre: "Indie", duration: "5:10", year: 2009 },
+  { title: "Holocene", artist: "Bon Iver", album: "Bon Iver, Bon Iver", genre: "Indie", duration: "5:36", year: 2011 },
+  { title: "Pink + White", artist: "Frank Ocean", album: "Blonde", genre: "Chill", duration: "3:04", year: 2016 },
+  { title: "Japanese Denim", artist: "Daniel Caesar", album: "Freudian", genre: "Chill", duration: "4:30", year: 2017 },
+  { title: "Best Part", artist: "Daniel Caesar feat. H.E.R.", album: "Freudian", genre: "Chill", duration: "3:29", year: 2017 },
+  { title: "Glue", artist: "Bicep", album: "Isles", genre: "Electronic", duration: "4:52", year: 2020 },
+  { title: "Space Song", artist: "Beach House", album: "Depression Cherry", genre: "Indie", duration: "5:20", year: 2015 },
+  { title: "Myth", artist: "Beach House", album: "Bloom", genre: "Indie", duration: "4:18", year: 2012 },
+  { title: "Do I Wanna Know?", artist: "Arctic Monkeys", album: "AM", genre: "Alternative", duration: "4:32", year: 2013 },
+  { title: "Teardrop", artist: "Massive Attack", album: "Mezzanine", genre: "Electronic", duration: "5:30", year: 1998 },
+  { title: "Open Eye Signal", artist: "Jon Hopkins", album: "Immunity", genre: "Electronic", duration: "7:48", year: 2013 },
+  { title: "Chamber of Reflection", artist: "Mac DeMarco", album: "Salad Days", genre: "Chill", duration: "3:51", year: 2014 },
+  { title: "The Less I Know the Better", artist: "Tame Impala", album: "Currents", genre: "Indie", duration: "3:36", year: 2015 },
+  { title: "Somebody Else", artist: "The 1975", album: "I Like It When You Sleep, for You Are So Beautiful Yet So Unaware of It", genre: "Alternative", duration: "5:47", year: 2016 },
+  { title: "Heartbeats", artist: "José González", album: "Veneer", genre: "Indie", duration: "2:40", year: 2003 },
+  { title: "Young Folks", artist: "Peter Bjorn and John", album: "Writer's Block", genre: "Indie", duration: "4:38", year: 2006 },
+  { title: "Tadow", artist: "Masego & FKJ", album: "Tadow", genre: "Chill", duration: "8:05", year: 2017 },
+  { title: "Warm on a Cold Night", artist: "HONNE", album: "Warm on a Cold Night", genre: "Chill", duration: "4:28", year: 2016 },
+  { title: "Sunset", artist: "The xx", album: "Coexist", genre: "Electronic", duration: "3:39", year: 2012 },
+  { title: "A Real Hero", artist: "College & Electric Youth", album: "A Real Hero", genre: "Synthwave", duration: "4:27", year: 2009 },
+  { title: "Nightcall", artist: "Kavinsky", album: "OutRun", genre: "Synthwave", duration: "4:18", year: 2013 },
+  { title: "Wait", artist: "M83", album: "Hurry Up, We're Dreaming", genre: "Alternative", duration: "5:55", year: 2011 },
+].map((song, index) => ({
+  ...song,
+  id: songs.length + index + 1,
+  image: songs[index % songs.length].image,
+  audio: ""
+}));
+
+export default [...songs, ...additionalSongs];
