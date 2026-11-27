@@ -11,7 +11,7 @@ npm run dev
 
 Open the local URL shown by Vite.
 
-Pushes to `main` build and deploy the app to GitHub Pages with GitHub Actions.
+GitHub Actions builds and publishes the app to `https://9514272785.github.io/soundspace/` whenever code is pushed to `main`.
 
 ## Included
 
