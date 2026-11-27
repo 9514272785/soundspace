@@ -11,6 +11,8 @@ npm run dev
 
 Open the local URL shown by Vite.
 
+Pushes to `main` build and deploy the app to GitHub Pages with GitHub Actions.
+
 ## Included
 
 - 2 pages: Home and Library
@@ -27,7 +29,7 @@ Open the local URL shown by Vite.
 Put audio files in `public/music/`, then update the matching `audio` value in `src/data/songs.js`, for example:
 
 ```js
-audio: "/music/my-track.mp3"
+audio: "/soundspace/music/my-track.mp3"
 ```
 
 The starter songs intentionally have empty audio paths. The interface and player controls are ready, but a song needs a valid audio file before it can play. Use audio you own or have permission to use.
